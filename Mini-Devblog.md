@@ -1,0 +1,10 @@
+## 29/01 - Day 1
+Got the project in my inbox this morning. Today was about walking and thinking, and looking at the countless existing blog engines to discover the general patterns and best practices. Serendipitously, I'd been working on a new blog of my own using Hugo, so I'd at least gotten a grip on what is expected of a "blog engine"; the features, file formats, and so on. I noticed that the markdown files provided by Auth0 begin with metadata, just like how it works with Hugo — so I'm going to have to process the files in a similar way. 
+
+I still have a little way to go in terms of learning/refreshing myself on the frameworks I'll need for this project. I'm hoping I'll be allowed to use express.js, as its one I've been wanting to try for a while, but haven't had a chance yet. Just waiting to hear back from Nathan, I don't want to look like I'm making things too easy lol. 
+
+## 30/01 - Still planning/thinking/designing...
+So far I've still mainly been working out how to approach the task. What I'm going to end up with is probably going to be a rudimentary node.js imitation of Hugo – working with simple markdown files for articles and serving them up according to a preset theme. I'm kind of using it as my target in terms of functionality and UX, but I'm studiously refraining from actually reading the source for ideas as to how they do specific things -- not that reading source in Go would substantially help me writing in node (especially since I don't know Go).
+
+
+
