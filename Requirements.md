@@ -7,7 +7,7 @@
   * search
 
 ## Inferred/derived requirements
-* The articles begin with a metadata section, like the Hyde blog engine uses. 
+* The articles begin with a metadata section, like the Hugo blog engine uses. 
   * Need to parse this information and do something with it (e.g. tag cloud), but more importantly strip it out before serving the actual page
 * Article preview and "read more" functionality on the main/index page
   * The post metadata will help with this - it includes a "description" field I can use
