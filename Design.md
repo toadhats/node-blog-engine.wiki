@@ -15,7 +15,7 @@
 ## What frameworks/modules am I using?
 
 ### Express
-I want to use it, and hopefully it's ok to do so. I feel that in this case it provides the right level of simplicity/functionality -- I don't think i'll need something with any more features (e.g. Bootstrap) but at the same time using something lower level like Connect (or Node's createServer) might not be efficient in terms of demonstrating my ability to develop a web application.
+I want to use it, and hopefully it's ok to do so. I feel that in this case it provides the right level of simplicity/functionality -- I don't think I'll need something with any more features (e.g. Bootstrap) but at the same time using something lower level like Connect (or Node's `createServer`) might not be efficient in terms of demonstrating my ability to develop a web application.
 
 If I am going to use Express, then this task really becomes a matter of finding (or writing where appropriate) the various middleware modules. 
 
@@ -23,12 +23,13 @@ If I am going to use Express, then this task really becomes a matter of finding 
 I've been debating internally as to whether I should be importing the markdown files into something like MongoDB or not, mainly because it seems like everyone else uses it whenever they can. 
 
 ### Pros
-* Filesystem access can be temperamental sometimes?
+* File system access can be temperamental sometimes?
 * Would help to pre-process the documents, as a way of avoiding doing work on a per-request basis?
 * It's trendy lol
 
 ### Cons
-* Database calls are slower than filesystem access?
+* Are database calls are slower than filesystem access?
+  * Sometimes they are, sometimes they aren't? I don't have the experience to make this call really.
 * Another layer to deal with (especially since I've only used it once before)
 * Is it necessary? The articles are given to me as files in a directory, and hosted on git; the directory contents can be cloned from the repo, etc.
 * Processing time should be negligible? (I have no experience to inform me as to how this assumption scales)
