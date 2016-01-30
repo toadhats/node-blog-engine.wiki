@@ -28,6 +28,7 @@ I've been debating internally as to whether I should be importing the markdown f
 * It's trendy lol
 
 ### Cons
+* Database calls are slower than filesystem access?
 * Another layer to deal with (especially since I've only used it once before)
 * Is it necessary? The articles are given to me as files in a directory, and hosted on git; the directory contents can be cloned from the repo, etc.
 * Processing time should be negligible? (I have no experience to inform me as to how this assumption scales)
