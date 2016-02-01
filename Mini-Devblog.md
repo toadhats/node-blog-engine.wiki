@@ -8,7 +8,7 @@ So far I've still mainly been working out how to approach the task. What I'm goi
 
 I haven't heard back yet re: using Express but I'm just going to go for it as I'm eager to get to coding. My first 'milestone' to aim for is getting the framework up and running, serving up the skeleton of what will become the index or article list. I might also take the time at this stage to see how I can apply the Auth0 CSS to the generated page -- if it looks like it might be too difficult then I'll set it aside, but if I can get it working I feel like it will add a lot of polish with fairly minimal effort on my part. I still have some learning to do though -- mainly Jade at this stage, as I'm still not 100% getting how it applies styles, and I need a bit more practice before I'd be fully comfortable passing text dynamically into the templates -- javascript strings work, but is there a better way?
 
-01/02 - Adventures with Jade
+## 01/02 - Adventures with Jade
 
 I've spent the last couple of days trying to develop a comprehensive understanding of Jade, and unfortunately what I've come to understand is that it's not capable by itself of doing what I need it to do - namely rendering arbitrary markdown files as webpages on demand. Its inbuilt filters are compile-time only, meaning I can't pass markdown from app.js (in turn from the markdown files in the directory) and have it translated to html. The solution (courtesy of [this stack question](http://stackoverflow.com/questions/7549627/passing-raw-markdown-text-to-jade?rq=1) seems to be a javascript function which is itself capable of the conversion, passed with the render() call into Jade: 
 
