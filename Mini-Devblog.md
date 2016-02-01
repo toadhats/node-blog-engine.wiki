@@ -19,7 +19,7 @@ Javascript:
 
 Then Jade:
 
-    text != md(markdownContent)
+    div!= md(markdownContent)
 
 That's my biggest problem solved, so I could at least get my app to bare minimum functionality now. However, I still haven't succeeded in creating a template that really *looks* like a blog, and while that's a secondary/subsequent issue it's still bothering me a lot. I'd feel a lot more confident if I had an attractive template into which I can insert the text once I've got the processing/conversion pathway done, which is the opposite to the way I usually think. In the past I've always thought a lot more bottom-up, concerning myself with the "back end" before worrying about presentation, but as this is such a visual task I feel like my priorities have been reversed. I'm still enjoying the challenge, though!
 
