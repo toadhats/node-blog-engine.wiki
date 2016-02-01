@@ -17,7 +17,24 @@
 ### Express
 I want to use it, and hopefully it's ok to do so. I feel that in this case it provides the right level of simplicity/functionality -- I don't think I'll need something with any more features (e.g. Bootstrap) but at the same time using something lower level like Connect (or Node's `createServer`) might not be efficient in terms of demonstrating my ability to develop a web application.
 
-If I am going to use Express, then this task really becomes a matter of finding (or writing where appropriate) the various middleware modules. 
+If I am going to use Express, then this task really becomes a matter of finding (or writing where appropriate) the various middleware modules.
+
+### [Marked](https://github.com/chjj/marked)
+
+What I'll be using to parse/render the markdown content. I'll need it because it looks like Jade's filters won't work if I'm loading the markdown content programmatically from the provided files.
+
+## Workflows
+
+### Creating the index page
+- Look in the directory to find all the article files
+- Grab and parse the metadata blocks from the files
+- Loop over all the articles, feed the metadata into the index template to render them as a set of 'article objects' with titles, author names, previews, et cetera.
+
+### Creating the article views
+- Grab the file for a given article
+- Parse the metadata to create the 'head content' for the article (Author name, date, pic, et cetera)
+- Remove the metadata block
+- Parse the article body to html and render
 
 ## To DB or not to DB
 I've been debating internally as to whether I should be importing the markdown files into something like MongoDB or not, mainly because it seems like everyone else uses it whenever they can. 
