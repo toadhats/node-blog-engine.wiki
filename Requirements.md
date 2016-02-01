@@ -14,7 +14,7 @@
   * This wouldn't really be a traditional "read more" approach (Description fields are not always the start of the post body text, but can be a summary of what the post will be about. This might actually be preferable for the content of this particular blog.)
 
 ## Extra bonus points
-* Make the generated pages conform to Auth0 CSS styles
+* Style the generated pages with Auth0 CSS
 * Display gravatar images
 * Work out what to do with "design" fields in metadata
 
