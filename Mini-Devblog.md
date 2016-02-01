@@ -10,11 +10,11 @@ I haven't heard back yet re: using Express but I'm just going to go for it as I'
 
 ## 01/02 - Working with Jade
 
-I've spent the last couple of days trying to develop a comprehensive understanding of Jade, and unfortunately what I've come to understand is that it's not capable by itself of doing what I need it to do - namely rendering arbitrary markdown files as webpages on demand. Its inbuilt filters are compile-time only, meaning I can't pass markdown from app.js (in turn from the markdown files in the directory) and have it translated to html. The solution (courtesy of [this stack question](http://stackoverflow.com/questions/7549627/passing-raw-markdown-text-to-jade?rq=1)) seems to be a javascript function which is itself capable of the conversion, passed with the render() call into Jade: 
+I've spent the last couple of days trying to develop a comprehensive understanding of Jade, and unfortunately what I've come to understand is that it's not capable by itself of doing what I need it to do - namely rendering arbitrary markdown files as webpages on demand. Its inbuilt filters are compile-time only, meaning I can't pass markdown from the JS router (in turn from the markdown files in the directory) and have it translated to html. The solution (courtesy of [this stack question](http://stackoverflow.com/questions/7549627/passing-raw-markdown-text-to-jade?rq=1)) seems to be a javascript function which is itself capable of the conversion, passed with the render() call into Jade: 
 
 Javascript:
 
-    var md = require("node-markdown").Markdown;
+    var md = require('marked');
     res.render('view', { md:md, markdownContent:data });
 
 Then Jade:
