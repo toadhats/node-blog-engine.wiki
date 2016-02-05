@@ -39,6 +39,8 @@ Since the async readFile calls meant the articles were being stored in memory in
 
 Update: Looks like moment.js should be able to fix this for me easily. Fingers crossed.
 
+Another update: Moment.js is magic. It must be what is being used behind the scenes on the actual Auth0 blog server, because it handles all the inconsistent formats just fine.
+
 ## 05/02 – Really crazy bug with really simple cause...
 
 Started getting an inexplicable exception when trying to render the array of article objects as summaries via jade. At first I thought it was my sorting code, but that didn't seem to have caused the issue, so I had to uncomment all my debug console.log() statements, and read over the output line by line. Eventually I realised that some weird junk was being fed in as 'content' amongst all the rest of the articles – it looked almost like an article had been corrupted, or as if some other file was being read. Due to the joys of async filesystem calls, I didn't figure it out right away – and it didn't help that the culprit was a hidden file: turned out the culprit was .DS_Store. Probably should have realised that was going to create problems sooner or later. After I wake up I need to see about modifying my readFiles function to ignore anything it finds that isn't an article, but a good start would be to ignore filenames beginning with a period.
