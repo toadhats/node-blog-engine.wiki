@@ -50,3 +50,13 @@ Started getting an inexplicable exception when trying to render the array of art
 Today I got the app to the point that it actually does what it's supposed to do: list all the articles and serve them up. Now it's just a matter of bugfixing/polishing/optimising/adding features. The first feature I need to add is pagination, which as always I've managed to overthink and overcomplicate.
 
 The thing is, because the files aren't guaranteed to be ordered properly in the directory (as far as I can tell) I've been having to load them all to sort them anyway. But loading all of them and then only showing a subset of them (based on which page I'm on) kind of feels like wasted work/time. The simplest approach, and the one I'm going to implement first, is just to do an Array.slice() right before sending the array to the jade template. It's not very elegant, but it should work. I don't think I can really do it any earlier than after I've already sorted the array so it won't be any faster than loading them all, although it MIGHT save some time on the Jade side.
+
+## 08/02 - Tag Cloud
+
+Spent the last couple of days dipping back into hard CS topics to figure out how I want to implement tag cloud functionality - in the end, after cooking up various approaches on my own and then agonising over the relative computational complexity involved, I've concluded that the best approach is to just use Lazy.js:
+- It's slower than for loops, but it's faster than all the other methods - and it scales well
+- It's like a million times easier to read
+- Functional approach, always refreshing/fun compared to classic imperative patterns
+- I will be able to implement the feature in like a couple of hours, instead of a couple of days.
+
+I don't feel the time I spent working on my own algorithms from first principles was wasted - for one, now I genuinely understand why I've chosen to discard those approaches in favour of using Lazy, and secondly, the whole process has significantly improved my understanding of computational complexity and big O notation - so not only do I understand what I've decided to do, but I'm better able to convey that understanding on paper/whiteboard.
